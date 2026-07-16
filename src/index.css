@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  /* Primary */
+  --color-primary: #E41E26;
+
+  /* Backgrounds */
+  --color-background: #F8FAFC;
+  --color-card: #FFFFFF;
+
+  /* Text */
+  --color-heading: #111827;
+  --color-text: #6B7280;
+
+  /* Status */
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+
+  /* Border */
+  --color-border: #E5E7EB;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0,0,0,.08);
+  --shadow-md: 0 8px 24px rgba(0,0,0,.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-background);
+  font-family: "Poppins", sans-serif;
+  color: var(--color-heading);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Reusable Utility Classes */
+
+.container-custom {
+  @apply max-w-7xl mx-auto px-4;
+}
+
+.btn-primary {
+  @apply text-white px-5 py-2 rounded-[var(--radius-md)] transition duration-300; 
+  background: var(--color-primary);
+}
+
+.btn-primary:hover {
+  filter: brightness(0.9);
+}
+
+.btn-secondary {
+  @apply border px-5 py-2 rounded-[var(--radius-md)] transition duration-300; 
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn-secondary:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+.card-custom {
+  @apply rounded-[var(--radius-lg)] transition duration-300; 
+  background: var(--color-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.card-custom:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.input-custom {
+  @apply w-full border rounded-[var(--radius-md)] px-4 py-2 outline-none focus:ring-2; 
+  border-color: var(--color-border);
+  --tw-ring-color: color-mix(in srgb, var(--color-primary) 30%, transparent);
+}
+
+.section-padding {
+  @apply py-16;
+}
+
+.text-heading {
+  color: var(--color-heading);
+}
+
+.text-muted {
+  color: var(--color-text);
+}
