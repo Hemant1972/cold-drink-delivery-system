@@ -1,4 +1,5 @@
-import Logo from "./Logo";
+// import Logo from "./Logo";
+import Logo from "../common/Logo";
 import NavLinks from "./NavLinks";
 import SearchBar from "./SearchBar";
 import CartButton from "./CartButton";
