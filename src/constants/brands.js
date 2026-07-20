@@ -1,0 +1,58 @@
+export const BRANDS = [
+  {
+    id: 1,
+    name: "Coca-Cola",
+    logo: null,
+    description: "Refreshing soft drinks loved worldwide.",
+    slug: "coca-cola",
+  },
+  {
+    id: 2,
+    name: "Pepsi",
+    logo: null,
+    description: "Popular carbonated beverages and juices.",
+    slug: "pepsi",
+  },
+  {
+    id: 3,
+    name: "Sprite",
+    logo: null,
+    description: "Lemon-lime flavored soft drinks.",
+    slug: "sprite",
+  },
+  {
+    id: 4,
+    name: "Fanta",
+    logo: null,
+    description: "Fruit-flavored sparkling drinks.",
+    slug: "fanta",
+  },
+  {
+    id: 5,
+    name: "Maaza",
+    logo: null,
+    description: "India's favorite mango drink.",
+    slug: "maaza",
+  },
+  {
+    id: 6,
+    name: "Bisleri",
+    logo: null,
+    description: "Trusted mineral water brand.",
+    slug: "bisleri",
+  },
+  {
+    id: 7,
+    name: "Sting",
+    logo: null,
+    description: "Energy drink by PepsiCo.",
+    slug: "sting",
+  },
+  {
+    id: 8,
+    name: "Slice",
+    logo: null,
+    description: "Delicious mango fruit drink.",
+    slug: "slice",
+  },
+];

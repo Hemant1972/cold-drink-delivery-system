@@ -1,0 +1,138 @@
+//  import cocaCola from "../assets/images/products/coca-cola-750ml.png";
+// import pepsi from "../assets/images/products/pepsi-750ml.png";
+// import sprite from "../assets/images/products/sprite-750ml.png";
+// import fanta from "../assets/images/products/fanta-750ml.png";
+// import maaza from "../assets/images/products/maaza-600ml.png";
+// import bisleri from "../assets/images/products/bisleri-1l.png";
+// import sting from "../assets/images/products/sting-250ml.png";
+// import slice from "../assets/images/products/slice-600ml.png";
+
+export const FEATURED_PRODUCTS = [
+  {
+    id: 1,
+    name: "Coca-Cola",
+    brand: "Coca-Cola",
+    image: null,
+    category: "Soft Drinks",
+    packSize: "750 ml",
+    wholesalePrice: 520,
+    originalPrice: 580,
+    rating: 4.8,
+    reviews: 125,
+    stock: true,
+    slug: "coca-cola-750ml",
+    featured: true,
+  },
+
+  {
+    id: 2,
+    name: "Pepsi",
+    brand: "Pepsi",
+    image: null,
+    category: "Soft Drinks",
+    packSize: "750 ml",
+    wholesalePrice: 510,
+    originalPrice: 570,
+    rating: 4.7,
+    reviews: 110,
+    stock: true,
+    slug: "pepsi-750ml",
+    featured: true,
+  },
+
+  {
+    id: 3,
+    name: "Sprite",
+    brand: "Sprite",
+    image: null,
+    category: "Soft Drinks",
+    packSize: "750 ml",
+    wholesalePrice: 500,
+    originalPrice: 560,
+    rating: 4.8,
+    reviews: 96,
+    stock: true,
+    slug: "sprite-750ml",
+    featured: true,
+  },
+
+  {
+    id: 4,
+    name: "Fanta",
+    brand: "Fanta",
+    image: null,
+    category: "Soft Drinks",
+    packSize: "750 ml",
+    wholesalePrice: 505,
+    originalPrice: 565,
+    rating: 4.6,
+    reviews: 84,
+    stock: true,
+    slug: "fanta-750ml",
+    featured: true,
+  },
+
+  {
+    id: 5,
+    name: "Maaza",
+    brand: "Maaza",
+    image: null,
+    category: "Juices",
+    packSize: "600 ml",
+    wholesalePrice: 430,
+    originalPrice: 480,
+    rating: 4.9,
+    reviews: 150,
+    stock: true,
+    slug: "maaza-600ml",
+    featured: true,
+  },
+
+  {
+    id: 6,
+    name: "Bisleri",
+    brand: "Bisleri",
+    image: null,
+    category: "Mineral Water",
+    packSize: "1 L",
+    wholesalePrice: 210,
+    originalPrice: 240,
+    rating: 4.8,
+    reviews: 210,
+    stock: true,
+    slug: "bisleri-1l",
+    featured: true,
+  },
+
+  {
+    id: 7,
+    name: "Sting",
+    brand: "PepsiCo",
+    image: null,
+    category: "Energy Drinks",
+    packSize: "250 ml",
+    wholesalePrice: 420,
+    originalPrice: 470,
+    rating: 4.7,
+    reviews: 90,
+    stock: true,
+    slug: "sting-250ml",
+    featured: true,
+  },
+
+  {
+    id: 8,
+    name: "Slice",
+    brand: "PepsiCo",
+    image: null,
+    category: "Juices",
+    packSize: "600 ml",
+    wholesalePrice: 425,
+    originalPrice: 475,
+    rating: 4.8,
+    reviews: 118,
+    stock: true,
+    slug: "slice-600ml",
+    featured: true,
+  },
+];
