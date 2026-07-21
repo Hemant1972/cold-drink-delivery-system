@@ -45,6 +45,11 @@ import FeaturesSection from "../../components/home/FeaturesSection";
 import CategoriesSection from "../../components/home/CategoriesSection";
 import FeaturedProductsSection from "../../components/home/FeaturedProductsSection";
 import BrandsSection from "../../components/home/BrandsSection";
+import DeliveryAreasSection from "../../components/home/DeliveryAreasSection";
+import WhyChooseUsSection from "../../components/home/WhyChooseUsSection";
+import TestimonialsSection from "../../components/home/TestimonialsSection";
+import FAQSection from "../../components/home/FAQSection";
+import CTASection from "../../components/home/CTASection";
 
 const Home = () => {
   return (
@@ -54,6 +59,11 @@ const Home = () => {
       <CategoriesSection />
       <FeaturedProductsSection />
       <BrandsSection />
+      <DeliveryAreasSection />
+      <WhyChooseUsSection/>
+      <TestimonialsSection />
+      <FAQSection />
+      <CTASection />
     </>
   );
 }
