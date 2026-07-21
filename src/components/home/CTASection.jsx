@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 
+import SectionContainer from "../common/SectionContainer";
 import { CTA_CONTENT } from "../../constants/cta";
 
 const CTASection = () => {
@@ -44,23 +45,17 @@ const CTASection = () => {
         "
       />
 
-      <div
+      <SectionContainer
         className="
           relative
-          mx-auto
           grid
-          max-w-7xl
           gap-14
-          px-4
-          sm:px-6
           lg:grid-cols-2
-          lg:px-8
         "
       >
         {/* Left */}
 
         <div>
-
           <span
             className="
               inline-block
@@ -132,7 +127,6 @@ const CTASection = () => {
               </span>
             ))}
           </div>
-
         </div>
 
         {/* Right */}
@@ -204,15 +198,13 @@ const CTASection = () => {
                         : undefined
                     }
                     rel="noopener noreferrer"
-                    className={`${classes}
-                      ${
-                        action.variant === "primary"
-                          ? "bg-white text-primary hover:bg-gray-100"
-                          : action.variant === "secondary"
-                          ? "bg-green-500 text-white hover:bg-green-600"
-                          : "border border-white bg-transparent text-white hover:bg-white hover:text-primary"
-                      }
-                    `}
+                    className={`${classes} ${
+                      action.variant === "primary"
+                        ? "bg-white text-primary hover:bg-gray-100"
+                        : action.variant === "secondary"
+                        ? "bg-green-500 text-white hover:bg-green-600"
+                        : "border border-white bg-transparent text-white hover:bg-white hover:text-primary"
+                    }`}
                   >
                     <Icon className="text-xl" />
                     {action.title}
@@ -238,9 +230,8 @@ const CTASection = () => {
               );
             })}
           </div>
-
         </div>
-      </div>
+      </SectionContainer>
     </section>
   );
 };
