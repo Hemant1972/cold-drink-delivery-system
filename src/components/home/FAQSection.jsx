@@ -1,3 +1,6 @@
+import SectionContainer from "../common/SectionContainer";
+import SectionHeader from "../common/SectionHeader";
+
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { FiArrowRight } from "react-icons/fi";
@@ -14,58 +17,20 @@ const FAQSection = () => {
 
   return (
     <section className="bg-white py-20">
-      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <SectionContainer className="max-w-5xl">
 
         {/* Section Header */}
 
-        <div className="mb-14 text-center">
-
-          <span
-            className="
-              inline-block
-              rounded-full
-              bg-red-100
-              px-4
-              py-2
-              text-sm
-              font-semibold
-              text-primary
-            "
-          >
-            FAQ
-          </span>
-
-          <h2
-            className="
-              mt-5
-              text-3xl
-              font-extrabold
-              text-heading
-              sm:text-4xl
-            "
-          >
-            Frequently Asked
-            <span className="block text-primary">
-              Questions
-            </span>
-          </h2>
-
-          <p
-            className="
-              mx-auto
-              mt-5
-              max-w-2xl
-              text-lg
-              leading-8
-              text-gray-600
-            "
-          >
-            Find answers to the most common questions about
-            wholesale ordering, delivery, pricing and customer
-            support.
-          </p>
-
-        </div>
+        <SectionHeader
+  align="center"
+  badge="FAQ"
+  title="Frequently Asked"
+  highlight="Questions"
+  description="
+    Find answers to the most common questions about wholesale
+    ordering, delivery, pricing and customer support.
+  "
+/>
 
         {/* FAQ List */}
 
@@ -137,7 +102,7 @@ const FAQSection = () => {
 
         </div>
 
-      </div>
+      </SectionContainer>
     </section>
   );
 };
